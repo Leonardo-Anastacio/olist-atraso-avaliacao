@@ -1,0 +1,12 @@
+# Dados brutos (baixados do Kaggle)
+dados/
+
+# Banco do DuckDB e arquivos temporários
+*.duckdb
+*.duckdb.wal
+
+# Executável do DuckDB
+duckdb.exe
+
+# Arquivos gerados (recriados pelo 12_exportar_powerbi.sql)
+powerbi/*.parquet
